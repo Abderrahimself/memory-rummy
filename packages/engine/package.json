@@ -1,0 +1,13 @@
+{
+  "name": "@memory-rummy/engine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Memory Rummy rules engine: pure, deterministic, platform-neutral.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  }
+}
