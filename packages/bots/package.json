@@ -1,0 +1,16 @@
+{
+  "name": "@memory-rummy/bots",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Computer players for Memory Rummy. They decide from a player view only, so they cannot cheat.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@memory-rummy/engine": "workspace:*"
+  }
+}
